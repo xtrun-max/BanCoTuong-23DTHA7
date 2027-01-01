@@ -1,0 +1,894 @@
+/* ======================================================
+   FRIENDS PAGE
+====================================================== */
+
+.friends-page {
+    min-height: calc(100vh - 80px);
+    padding: 48px 24px 70px;
+    color: #f2eee5;
+    background:
+        radial-gradient(
+            circle at 15% 0%,
+            rgba(177, 137, 66, 0.12),
+            transparent 34%
+        ),
+        linear-gradient(135deg, #101b2b 0%, #0b1422 100%);
+}
+
+.friends-container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+/* ======================================================
+   PAGE HEADING
+====================================================== */
+
+.friends-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.friends-eyebrow {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #d7b56d;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+.friends-heading h1 {
+    margin: 0;
+    color: #f3dfb0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 5vw, 46px);
+    font-weight: 700;
+}
+
+.friends-heading p {
+    max-width: 600px;
+    margin: 10px 0 0;
+    color: #aeb8c6;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.friends-heading-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    border: 1px solid rgba(215, 181, 109, 0.35);
+    border-radius: 22px;
+    background: rgba(215, 181, 109, 0.08);
+    color: #dfbd78;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+}
+
+/* ======================================================
+   STATISTICS
+====================================================== */
+
+.friends-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.friends-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-height: 86px;
+    padding: 18px;
+    border: 1px solid rgba(204, 176, 119, 0.17);
+    border-radius: 15px;
+    background: rgba(25, 39, 57, 0.78);
+}
+
+.friends-stat-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(215, 181, 109, 0.12);
+    color: #e1bf79;
+    font-size: 22px;
+}
+
+.friends-stat-card div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.friends-stat-card strong {
+    color: #f2dfb5;
+    font-size: 23px;
+    line-height: 1.1;
+}
+
+.friends-stat-card div span {
+    color: #aeb8c6;
+    font-size: 12px;
+}
+
+/* ======================================================
+   NOTIFICATION
+====================================================== */
+
+.friends-notice {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 13px 16px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.friends-notice button {
+    flex-shrink: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.friends-notice-success {
+    border-color: rgba(75, 170, 120, 0.35);
+    background: rgba(39, 119, 78, 0.14);
+    color: #a9e3bf;
+}
+
+.friends-notice-error {
+    border-color: rgba(210, 92, 92, 0.4);
+    background: rgba(145, 47, 47, 0.15);
+    color: #ffb6b6;
+}
+
+.friends-notice-warning {
+    border-color: rgba(215, 181, 109, 0.4);
+    background: rgba(215, 181, 109, 0.1);
+    color: #f2d99f;
+}
+
+/* ======================================================
+   TABS
+====================================================== */
+
+.friends-tabs {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 22px;
+    padding: 6px;
+    border: 1px solid rgba(204, 176, 119, 0.17);
+    border-radius: 13px;
+    background: rgba(18, 31, 47, 0.85);
+}
+
+.friends-tabs button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 43px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: #aab5c4;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.friends-tabs button:hover {
+    background: rgba(215, 181, 109, 0.08);
+    color: #f3dfb0;
+}
+
+.friends-tabs button.active {
+    background: linear-gradient(135deg, #ddbd7d, #b78d4d);
+    color: #172131;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+.friends-tabs button span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    border-radius: 20px;
+    background: rgba(0, 0, 0, 0.17);
+    font-size: 11px;
+}
+
+/* ======================================================
+   CONTENT
+====================================================== */
+
+.friends-content {
+    min-height: 300px;
+    padding: 25px;
+    border: 1px solid rgba(204, 176, 119, 0.18);
+    border-radius: 16px;
+    background: rgba(21, 35, 52, 0.83);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.13);
+}
+
+.friends-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.friends-section-heading h2 {
+    margin: 0;
+    color: #f0dcae;
+    font-size: 18px;
+}
+
+.friends-section-heading p {
+    margin: 6px 0 0;
+    color: #9eabbc;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.friends-secondary-button {
+    padding: 9px 13px;
+    border: 1px solid rgba(215, 181, 109, 0.3);
+    border-radius: 8px;
+    background: rgba(215, 181, 109, 0.08);
+    color: #e2c68f;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.friends-secondary-button:hover {
+    background: rgba(215, 181, 109, 0.16);
+}
+
+/* ======================================================
+   PLAYER AVATAR
+====================================================== */
+
+.friends-avatar {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid rgba(224, 190, 120, 0.4);
+    border-radius: 50%;
+    background: linear-gradient(145deg, #344962, #172638);
+    color: #f0d59d;
+    font-weight: 800;
+}
+
+.friends-avatar-normal {
+    width: 52px;
+    height: 52px;
+    font-size: 20px;
+}
+
+.friends-avatar-small {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+}
+
+.friends-avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ======================================================
+   PLAYER LIST
+====================================================== */
+
+.friends-list {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.friends-player-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+    padding: 15px;
+    border: 1px solid rgba(181, 193, 208, 0.1);
+    border-radius: 12px;
+    background: rgba(12, 25, 40, 0.58);
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.friends-player-card:hover {
+    border-color: rgba(215, 181, 109, 0.3);
+    background: rgba(25, 43, 63, 0.8);
+}
+
+.friends-player-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.friends-player-info strong {
+    overflow-wrap: anywhere;
+    color: #f0e7d3;
+    font-size: 14px;
+}
+
+.friends-player-info > span {
+    overflow-wrap: anywhere;
+    color: #9baabd;
+    font-size: 12px;
+}
+
+.friends-player-info small {
+    color: #8190a3;
+    font-size: 11px;
+}
+
+.friends-status,
+.friends-pending {
+    flex-shrink: 0;
+    padding: 6px 10px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.friends-status {
+    border: 1px solid rgba(74, 165, 113, 0.25);
+    background: rgba(51, 137, 88, 0.13);
+    color: #9ed6b1;
+}
+
+.friends-pending {
+    border: 1px solid rgba(215, 181, 109, 0.25);
+    background: rgba(215, 181, 109, 0.1);
+    color: #e5c98d;
+}
+
+/* ======================================================
+   PLAYER ACTION BUTTONS
+====================================================== */
+
+.friends-player-actions {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+.friends-invite-button,
+.friends-danger-button,
+.friends-remove-button,
+.friends-text-button {
+    min-height: 35px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.friends-invite-button {
+    border: 1px solid #d3b16f;
+    background: linear-gradient(135deg, #ddbd7d, #b78e4f);
+    color: #192334;
+}
+
+.friends-invite-button:hover:not(:disabled) {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.friends-danger-button,
+.friends-remove-button {
+    border: 1px solid rgba(213, 105, 105, 0.35);
+    background: rgba(149, 54, 54, 0.12);
+    color: #f1a9a9;
+}
+
+.friends-danger-button:hover:not(:disabled),
+.friends-remove-button:hover:not(:disabled) {
+    background: rgba(168, 62, 62, 0.25);
+}
+
+.friends-text-button {
+    border: 1px solid rgba(160, 174, 192, 0.2);
+    background: transparent;
+    color: #aeb8c6;
+}
+
+.friends-confirm-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.friends-player-actions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ======================================================
+   ROOM INVITE PANEL
+====================================================== */
+
+.friends-room-invite-panel {
+    margin-bottom: 23px;
+    padding: 19px;
+    border: 1px solid rgba(215, 181, 109, 0.25);
+    border-radius: 13px;
+    background:
+        linear-gradient(
+            120deg,
+            rgba(170, 128, 58, 0.12),
+            rgba(24, 39, 57, 0.65)
+        );
+}
+
+.friends-room-invite-info {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.friends-panel-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    background: rgba(215, 181, 109, 0.12);
+    color: #e4c482;
+    font-size: 21px;
+}
+
+.friends-room-invite-info h3 {
+    margin: 0;
+    color: #f0dcae;
+    font-size: 14px;
+}
+
+.friends-room-invite-info p {
+    margin: 5px 0 0;
+    color: #a6b2c0;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.friends-room-code-control {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 17px;
+}
+
+.friends-room-code-control input {
+    flex: 1;
+    min-width: 0;
+    height: 42px;
+    padding: 0 13px;
+    border: 1px solid rgba(183, 198, 215, 0.2);
+    border-radius: 8px;
+    outline: none;
+    background: rgba(8, 19, 32, 0.65);
+    color: #f0e7d3;
+    font-size: 13px;
+}
+
+.friends-room-code-control input:focus {
+    border-color: #cba969;
+    box-shadow: 0 0 0 3px rgba(203, 169, 105, 0.1);
+}
+
+.friends-room-code-control input::placeholder {
+    color: #76869b;
+}
+
+.friends-room-code-control a {
+    flex-shrink: 0;
+    color: #d9bd82;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.friends-room-code-control a:hover {
+    text-decoration: underline;
+}
+
+.friends-hint {
+    margin: 11px 0 0;
+    color: #8797aa;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* ======================================================
+   SEARCH
+====================================================== */
+
+.friends-search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 23px;
+}
+
+.friends-search-input-wrap {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid rgba(183, 198, 215, 0.2);
+    border-radius: 9px;
+    background: rgba(8, 19, 32, 0.65);
+}
+
+.friends-search-input-wrap:focus-within {
+    border-color: #cba969;
+}
+
+.friends-search-input-wrap > span {
+    color: #d8b874;
+    font-size: 22px;
+}
+
+.friends-search-input-wrap input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: #f0e7d3;
+    font-size: 13px;
+}
+
+.friends-search-input-wrap input::placeholder {
+    color: #7f8da0;
+}
+
+.friends-search-form > button {
+    min-width: 112px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #ddbd7d, #b78e4f);
+    color: #192334;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.friends-search-form > button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* ======================================================
+   REQUEST SECTIONS
+====================================================== */
+
+.friends-request-section + .friends-request-section {
+    margin-top: 35px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(183, 198, 215, 0.12);
+}
+
+.friends-empty-small {
+    min-height: auto !important;
+    padding: 20px !important;
+}
+
+.friends-empty-small p {
+    margin: 0 !important;
+}
+
+/* ======================================================
+   ROOM INVITATIONS
+====================================================== */
+
+.friends-room-invitations {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.friends-room-invitation {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    border: 1px solid rgba(181, 193, 208, 0.1);
+    border-radius: 12px;
+    background: rgba(12, 25, 40, 0.58);
+}
+
+.friends-room-invitation-icon {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(215, 181, 109, 0.12);
+    color: #e2bf79;
+    font-size: 22px;
+}
+
+.friends-room-invitation-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.friends-room-invitation-info strong {
+    overflow-wrap: anywhere;
+    color: #f0dfba;
+    font-size: 14px;
+}
+
+.friends-room-invitation-info span,
+.friends-room-invitation-info small {
+    overflow-wrap: anywhere;
+    color: #9eacbd;
+    font-size: 11px;
+}
+
+/* ======================================================
+   EMPTY STATE
+====================================================== */
+
+.friends-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.friends-empty > span {
+    margin-bottom: 12px;
+    color: #d2b271;
+    font-size: 38px;
+}
+
+.friends-empty h3 {
+    margin: 0;
+    color: #e8d3a7;
+    font-size: 16px;
+}
+
+.friends-empty p {
+    max-width: 420px;
+    margin: 9px 0 18px;
+    color: #97a6b8;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.friends-empty > button {
+    padding: 10px 17px;
+    border: 0;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #ddbd7d, #b78e4f);
+    color: #192334;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+/* ======================================================
+   LOADING
+====================================================== */
+
+.friends-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    color: #aab7c6;
+    font-size: 13px;
+}
+
+.friends-spinner {
+    width: 35px;
+    height: 35px;
+    margin-bottom: 14px;
+    border: 3px solid rgba(215, 181, 109, 0.18);
+    border-top-color: #d8b874;
+    border-radius: 50%;
+    animation: friends-spin 0.8s linear infinite;
+}
+
+@keyframes friends-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ======================================================
+   FOOTER
+====================================================== */
+
+.friends-footer {
+    margin-top: 23px;
+}
+
+.friends-footer a {
+    color: #cbb17b;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.friends-footer a:hover {
+    color: #f0dcae;
+    text-decoration: underline;
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-width: 760px) {
+    .friends-page {
+        padding: 30px 15px 50px;
+    }
+
+    .friends-stats {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .friends-stat-card {
+        min-height: 70px;
+        padding: 13px 15px;
+    }
+
+    .friends-heading-icon {
+        width: 58px;
+        height: 58px;
+        border-radius: 16px;
+        font-size: 30px;
+    }
+
+    .friends-content {
+        padding: 17px;
+    }
+
+    .friends-tabs {
+        overflow-x: auto;
+    }
+
+    .friends-tabs button {
+        flex: 1;
+        min-width: max-content;
+        padding: 0 12px;
+        font-size: 12px;
+    }
+
+    .friends-player-card,
+    .friends-room-invitation {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .friends-player-info {
+        flex-basis: calc(100% - 70px);
+    }
+
+    .friends-player-card > .friends-status,
+    .friends-player-card > .friends-player-actions {
+        margin-left: 67px;
+    }
+
+    .friends-player-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .friends-room-invitation-info {
+        flex-basis: calc(100% - 60px);
+    }
+
+    .friends-room-invitation .friends-player-actions {
+        margin-left: 58px;
+    }
+
+    .friends-room-code-control {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .friends-room-code-control input {
+        width: 100%;
+        flex: auto;
+    }
+
+    .friends-room-code-control a {
+        align-self: flex-start;
+    }
+}
+
+@media (max-width: 480px) {
+    .friends-heading {
+        align-items: flex-start;
+    }
+
+    .friends-heading p {
+        font-size: 12px;
+    }
+
+    .friends-heading-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 26px;
+    }
+
+    .friends-search-form {
+        flex-direction: column;
+    }
+
+    .friends-search-form > button {
+        min-height: 43px;
+    }
+
+    .friends-section-heading {
+        align-items: flex-start;
+    }
+
+    .friends-stat-card strong {
+        font-size: 20px;
+    }
+}  

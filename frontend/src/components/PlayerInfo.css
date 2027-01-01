@@ -1,0 +1,41 @@
+
+.player-avatar {
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.player-avatar-fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.player-avatar-image {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+.player-info-text {
+    min-width: 0;
+}
+
+.player-info-text h3 {
+    overflow-wrap: anywhere;
+}
+
+.player-username {
+    display: block;
+    margin-top: 3px;
+    color: #a5b2c2;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}

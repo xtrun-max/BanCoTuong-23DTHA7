@@ -1,0 +1,296 @@
+
+.room-video-chat {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    color: #f5f0e5;
+    background: linear-gradient(145deg, #111c2c, #0b1421);
+    border: 1px solid rgba(212, 175, 91, 0.25);
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.room-video-chat__header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.room-video-chat__icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border: 1px solid rgba(215, 185, 110, 0.35);
+    border-radius: 12px;
+    background: rgba(215, 185, 110, 0.12);
+    color: #d7b96e;
+    font-size: 25px;
+}
+
+.room-video-chat__heading {
+    min-width: 0;
+    flex: 1;
+}
+
+.room-video-chat__heading h3 {
+    margin: 0 0 4px;
+    color: #f5e8c6;
+    font-size: 16px;
+}
+
+.room-video-chat__heading p {
+    margin: 0;
+    color: #9ba9ba;
+    font-size: 11px;
+}
+
+.room-video-chat__connection {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #a4afbd;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.room-video-chat__connection > span {
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #d49a48;
+}
+
+.room-video-chat__connection.is-connected > span {
+    background: #51c878;
+    box-shadow: 0 0 9px rgba(81, 200, 120, 0.6);
+}
+
+.room-video-chat__videos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 12px;
+}
+
+.room-video-chat__video-card {
+    position: relative;
+    min-width: 0;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 11px;
+    background: #080e18;
+}
+
+.room-video-chat__video-label {
+    position: absolute;
+    z-index: 2;
+    top: 9px;
+    left: 9px;
+    padding: 5px 8px;
+    border: 1px solid rgba(215, 185, 110, 0.25);
+    border-radius: 5px;
+    background: rgba(9, 16, 28, 0.78);
+    color: #e6cc8c;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.room-video-chat__video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #080e18;
+}
+
+.room-video-chat__video.hidden {
+    display: none;
+}
+
+.room-video-chat__local-video {
+    transform: scaleX(-1);
+}
+
+.room-video-chat__placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    text-align: center;
+}
+
+.room-video-chat__placeholder > span {
+    margin-bottom: 8px;
+    color: #b99854;
+    font-size: 32px;
+}
+
+.room-video-chat__placeholder strong {
+    color: #e9e1d2;
+    font-size: 12px;
+}
+
+.room-video-chat__placeholder p {
+    margin: 6px 0 0;
+    color: #8492a5;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.room-video-chat__call-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 12px 13px;
+    color: #b8c3d1;
+    font-size: 12px;
+}
+
+.room-video-chat__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #738095;
+}
+
+.room-video-chat__dot.is-active {
+    background: #e5b653;
+    box-shadow: 0 0 8px rgba(229, 182, 83, 0.5);
+}
+
+.room-video-chat__dot.is-connected {
+    background: #51c878;
+    box-shadow: 0 0 8px rgba(81, 200, 120, 0.6);
+}
+
+.room-video-chat__error {
+    margin: 0 12px 12px;
+    padding: 10px 12px;
+    border: 1px solid rgba(239, 93, 93, 0.3);
+    border-radius: 8px;
+    background: rgba(160, 45, 45, 0.15);
+    color: #ffaaaa;
+    font-size: 12px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.room-video-chat__incoming {
+    margin: 0 12px 12px;
+    padding: 13px;
+    border: 1px solid rgba(215, 185, 110, 0.25);
+    border-radius: 10px;
+    background: rgba(215, 185, 110, 0.08);
+}
+
+.room-video-chat__incoming strong {
+    color: #f1d796;
+    font-size: 13px;
+}
+
+.room-video-chat__incoming p {
+    margin: 5px 0 0;
+    color: #aab6c5;
+    font-size: 12px;
+}
+
+.room-video-chat__controls,
+.room-video-chat__actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 9px;
+    padding: 0 12px 14px;
+}
+
+.room-video-chat__button {
+    min-height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 0 13px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    background: #26364b;
+    color: #f1eee7;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: filter 0.2s, opacity 0.2s;
+}
+
+.room-video-chat__button:hover:not(:disabled) {
+    filter: brightness(1.2);
+}
+
+.room-video-chat__button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.room-video-chat__button.call,
+.room-video-chat__button.accept {
+    border-color: rgba(81, 200, 120, 0.3);
+    background: #286c45;
+    color: #f1fff4;
+}
+
+.room-video-chat__button.danger {
+    border-color: rgba(239, 93, 93, 0.3);
+    background: #873c42;
+    color: #fff1f1;
+}
+
+.room-video-chat__button.muted {
+    border-color: rgba(229, 182, 83, 0.3);
+    background: #6c552c;
+}
+
+.room-video-chat__footer {
+    padding: 10px 13px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    color: #738196;
+    font-size: 10px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .room-video-chat__header {
+        flex-wrap: wrap;
+    }
+
+    .room-video-chat__connection {
+        width: 100%;
+        margin-left: 54px;
+    }
+
+    .room-video-chat__videos {
+        gap: 7px;
+        padding: 9px;
+    }
+
+    .room-video-chat__placeholder strong {
+        font-size: 10px;
+    }
+
+    .room-video-chat__placeholder p {
+        font-size: 9px;
+    }
+
+    .room-video-chat__button {
+        flex: 1;
+        min-width: 100px;
+    }
+}

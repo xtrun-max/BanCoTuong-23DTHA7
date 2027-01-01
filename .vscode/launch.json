@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Backend (Ky Dao Tranh Hung)",
+            "request": "launch",
+            "mainClass": "com.kydaotranhhung.backend.BackendApplication",
+            "projectName": "backend",
+            "env": {
+                "DB_PASSWORD": "kdt_app",
+                "JWT_SECRET": "S3lEYW9UcmFuaEh1bmdTdXBlclNlY3JldEtleTIwMjYh"
+            }
+        }
+    ]
+}

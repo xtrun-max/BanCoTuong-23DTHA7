@@ -1,0 +1,321 @@
+/*
+ * Modal tạo phòng cho KỲ ĐẠO TRANH HÙNG.
+ * File này được import riêng trong RoomList.jsx để không ghi đè RoomUI.css.
+ */
+
+.create-room-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 22px;
+    overflow-y: auto;
+    background: rgba(4, 9, 16, 0.78);
+    -webkit-backdrop-filter: blur(7px);
+    backdrop-filter: blur(7px);
+    animation: createRoomModalFadeIn 0.18s ease-out;
+}
+
+.create-room-modal-dialog {
+    width: min(560px, 100%);
+    max-height: min(88vh, 820px);
+    overflow-y: auto;
+    border: 1px solid rgba(214, 172, 108, 0.55);
+    border-radius: 18px;
+    background: linear-gradient(145deg, #1b293b 0%, #111b29 100%);
+    box-shadow:
+        0 28px 90px rgba(0, 0, 0, 0.58),
+        0 0 0 1px rgba(255, 255, 255, 0.025) inset;
+    color: #f4f0e8;
+    animation: createRoomModalRiseIn 0.22s ease-out;
+}
+
+.create-room-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 24px 26px 20px;
+    border-bottom: 1px solid rgba(64, 81, 102, 0.65);
+}
+
+.create-room-modal-heading {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.create-room-modal-mark {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(214, 172, 108, 0.45);
+    border-radius: 13px;
+    background: rgba(214, 172, 108, 0.1);
+    color: #e2bd80;
+    font-size: 27px;
+}
+
+.create-room-modal-eyebrow {
+    display: block;
+    margin-bottom: 5px;
+    color: #d6ac6c;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.create-room-modal-header h3 {
+    margin: 0;
+    color: #f4f0e8;
+    font-size: 21px;
+    line-height: 1.3;
+}
+
+.create-room-modal-header p {
+    margin: 6px 0 0;
+    color: #9eacbc;
+    font-size: 12px;
+    line-height: 1.55;
+}
+
+.create-room-modal-close {
+    width: 35px;
+    height: 35px;
+    flex: 0 0 35px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #405166;
+    border-radius: 9px;
+    background: #172434;
+    color: #c4ced9;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    transition: 0.18s ease;
+}
+
+.create-room-modal-close:hover:not(:disabled) {
+    border-color: #d6ac6c;
+    background: rgba(214, 172, 108, 0.12);
+    color: #f2d49c;
+}
+
+.create-room-modal-close:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.create-room-modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding: 23px 26px 26px;
+}
+
+.create-room-modal-field {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.create-room-modal-field label {
+    color: #e7dfd2;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.create-room-modal-field input,
+.create-room-modal-field select {
+    width: 100%;
+    min-height: 45px;
+    padding: 11px 13px;
+    border: 1px solid #405166;
+    border-radius: 9px;
+    outline: none;
+    background: #111c2a;
+    color: #f4f0e8;
+    color-scheme: dark;
+    font: inherit;
+    font-size: 13px;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.create-room-modal-field input::placeholder {
+    color: #78889b;
+}
+
+.create-room-modal-field input:focus,
+.create-room-modal-field select:focus {
+    border-color: #d6ac6c;
+    background: #142234;
+    box-shadow: 0 0 0 3px rgba(214, 172, 108, 0.13);
+}
+
+.create-room-modal-field select option {
+    background: #172434;
+    color: #f4f0e8;
+}
+
+.create-room-modal-password {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+}
+
+.create-room-modal-password input {
+    flex: 1;
+    min-width: 0;
+}
+
+.create-room-modal-password-toggle {
+    min-width: 58px;
+    padding: 0 12px;
+    border: 1px solid #49596c;
+    border-radius: 9px;
+    background: #293849;
+    color: #e7c991;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.18s ease;
+}
+
+.create-room-modal-password-toggle:hover {
+    border-color: #d6ac6c;
+    background: #34485d;
+}
+
+.create-room-modal-hint {
+    color: #8796a8;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.create-room-modal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.create-room-modal-error {
+    margin: 0;
+    padding: 11px 13px;
+    border: 1px solid rgba(219, 123, 109, 0.42);
+    border-radius: 9px;
+    background: rgba(107, 45, 42, 0.2);
+    color: #f0aaa0;
+    font-size: 12px;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.create-room-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-top: 2px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(64, 81, 102, 0.58);
+}
+
+.create-room-modal-actions .btn {
+    min-width: 112px;
+}
+
+.create-room-modal-submit {
+    min-width: 155px !important;
+}
+
+.create-room-modal-actions .btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.create-room-modal-close:focus-visible,
+.create-room-modal-password-toggle:focus-visible,
+.create-room-modal-actions .btn:focus-visible {
+    outline: 2px solid #e6c48b;
+    outline-offset: 3px;
+}
+
+@keyframes createRoomModalFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes createRoomModalRiseIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.985);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 560px) {
+    .create-room-modal-overlay {
+        align-items: flex-end;
+        padding: 10px;
+    }
+
+    .create-room-modal-dialog {
+        width: 100%;
+        max-height: 92vh;
+        border-radius: 16px;
+    }
+
+    .create-room-modal-header {
+        padding: 19px 17px 16px;
+    }
+
+    .create-room-modal-mark {
+        width: 42px;
+        height: 42px;
+        flex-basis: 42px;
+        font-size: 23px;
+    }
+
+    .create-room-modal-header h3 {
+        font-size: 18px;
+    }
+
+    .create-room-modal-form {
+        gap: 15px;
+        padding: 18px 17px 20px;
+    }
+
+    .create-room-modal-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .create-room-modal-actions {
+        flex-direction: column-reverse;
+        align-items: stretch;
+    }
+
+    .create-room-modal-actions .btn,
+    .create-room-modal-submit {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .create-room-modal-overlay,
+    .create-room-modal-dialog {
+        animation: none;
+    }
+}
